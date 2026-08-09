@@ -11,6 +11,13 @@ thing is `npm install && npm start`.
 
 ![Node](https://img.shields.io/badge/Node-22%2B-339933) ![Express](https://img.shields.io/badge/Express-4-000000) ![Tests](https://img.shields.io/badge/tests-43%20passing-34d399) ![License](https://img.shields.io/badge/license-MIT-green)
 
+[![Deploy to Render](https://render.com/images/deploy-to-render-button.svg)](https://render.com/deploy?repo=https://github.com/pri12ya871/auth-service)
+
+> **Note on the hosted demo:** Render's free plan has no persistent disk, so the SQLite
+> file lives in the container and is wiped on every restart and spin-down. Accounts
+> created against a free-tier deploy do not survive. That is fine for trying the API and
+> wrong for anything else — a real deployment wants a paid disk or Postgres.
+
 ## Quick start
 
 ```bash
