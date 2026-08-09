@@ -1,0 +1,20 @@
+{
+  "name": "auth-service",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "JWT auth service with refresh-token rotation and reuse detection, on SQLite.",
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.js",
+    "dev": "node --watch --disable-warning=ExperimentalWarning src/server.js",
+    "test": "node --test --disable-warning=ExperimentalWarning",
+    "migrate": "node --disable-warning=ExperimentalWarning src/db/migrate.js",
+    "promote": "node --disable-warning=ExperimentalWarning src/db/promote.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}

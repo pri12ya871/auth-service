@@ -1,0 +1,21 @@
+node_modules
+
+.env
+.env.*
+!.env.example
+
+# The SQLite database and its write-ahead log
+data/
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+.claude/
+
+npm-debug.log*
+coverage/
